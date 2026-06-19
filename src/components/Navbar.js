@@ -51,6 +51,7 @@ const Navbar = () => {
           <Link to="/about" className="nav-link font-bold tracking-widest" onClick={() => setMobileMenuOpen(false)}>About</Link>
           <Link to="/gallery" className="nav-link font-bold tracking-widest" onClick={() => setMobileMenuOpen(false)}>Gallery</Link>
           <Link to="/classes" className="nav-link font-bold tracking-widest" onClick={() => setMobileMenuOpen(false)}>Classes</Link>
+          <Link to="/contact" className="btn-primary py-3 px-8 text-xs bg-dark hover:bg-primary transition-colors duration-500 mt-4" onClick={() => setMobileMenuOpen(false)}>Inquire Now</Link>
         </div>
       )}
     </nav>
